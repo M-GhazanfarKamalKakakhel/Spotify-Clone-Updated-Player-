@@ -1,0 +1,390 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat';
+    color: white;
+    
+}
+body{
+    overflow: hidden;
+}
+.main-container{
+    background-color: black;
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+}
+
+.sidebar{
+    background-color: black;
+    min-height: 100vh;
+    width: 22.5vw;
+    overflow: hidden;
+}
+
+
+
+
+.options{
+    background-color: #121212;
+    height: 17vh;
+    border-radius: 3vh;
+    margin: 1.2vh;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.option{
+    margin-bottom: 2vh;
+}
+.option a{
+    text-decoration: none;
+    line-height: 3vh;
+    margin-left: 3vh;
+    font-weight: 600;
+    font-size: 1.8vh;
+}
+
+.option i{
+    margin-left: 2vh;
+    font-weight: 600;
+    font-size: 2.3vh;
+}
+
+.lower-sidebar{
+    background-color: #121212;
+    height: 70vh;
+    border-radius: 2vh;
+    margin: 1.2vh;
+}
+
+.library{
+    background-color: #121212;
+    height: 10vh;
+    border-radius: 2vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.library img{
+    height: 2.3vh;
+    width: 2.3vh;
+    margin: 2vh;
+}
+.library-plusandarrow{
+    margin-right: 2vh;
+    margin-top: 2vh;
+}
+
+.library-icon{
+    display: flex;
+}
+.library-icon h3{
+    margin-top: 2vh;
+}
+
+.create-playlist{
+    background-color: #1f1f1f;
+    height: 18vh;
+    border-radius: 2vh;
+    justify-content: space-between;
+    padding-left: 3vh;
+    padding-top: 2vh;
+    margin-top: 2vh;
+    margin-left: 1.3vh;
+    margin-right: 1.3vh;
+    
+}
+
+.create-playlist button{
+    color: black;
+    padding: 0.8vh;
+    border-radius: 3vh;
+    border: none;
+    font-weight: 600;
+    margin-top: 2vh;
+}
+.two button{
+    margin-top: 2vh;
+    
+}
+
+.create-playlist h5,p{
+    padding-top: 1vh;
+    font-size: 2vh;
+}
+
+.create-playlist p{
+    font-size: 1.5vh;
+}
+
+.two h5{
+    font-size: 1.74vh;
+}
+
+
+/* main content now */
+
+.content{
+    background-color: #121212;
+    height: calc(100vh - 10vh);
+    width: 77.5vw;
+    margin-top: 1.5vh;
+    margin-right: 1.5vh;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    border-radius: 2%;
+    
+}
+
+.navbar{
+    background-color: #121212;
+    height: 6vh;
+    display: flex;
+    justify-content:space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-radius: 2%;
+    
+    
+}
+
+.leftnavbar{
+    display: flex;
+    align-items: center;
+
+}
+.lessandgreaterthen{
+    margin: 0.25vh;
+    /* margin-top: 1vh; */
+}
+.rightnavbaroptions {
+    margin-right: 1vh;
+}
+.rightnavbaroptions button{
+    color: black;
+    padding: 0.9vh;
+    border-radius: 3vh;
+    border: none;   
+    font-weight: 600;
+}
+
+.rightnavbar{
+    display: flex;
+    align-items: center;
+}
+
+.usericon{
+    font-size: 2.5vh;
+}
+
+.recentlyplayed{
+    margin-top: 3vh;
+    font-size: 1.9vh;
+}
+
+
+.lowercontent{
+    margin-left: 3.5vh;
+}
+.top50{
+    margin-top: 3vh;
+    height: 35vh;
+    width: 25vh;
+    border-radius: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f1f1f;
+}
+
+.top50 img{
+    height: 20vh;
+    width: 22vh;
+    border-radius: 1vh;
+}
+.top50text{
+    margin-left: 1vh;
+}
+
+.cardsection{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.cards{
+    margin: 2vh;
+}
+
+.podcasts{
+    margin-top: 2vh;
+    font-size: 1.9vh;
+}
+
+
+.player{
+    background-color: #121212;
+    position: fixed;
+    bottom: 0;
+    height: 10vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.left-player{
+    /* border: 2px solid black; */
+    height: 9.4vh;
+    width: 20vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+} 
+
+.sing-image{
+    background-image: url(playerIcons/album_picture.jpeg);
+    background-size: cover;
+    width: 4vw;
+    height: 4vw;
+}
+
+.heart{
+    background-image: url(playerIcons/album_icon1.png);
+    background-size: cover;
+    width: 2vw;
+    height: 2vw;
+}
+
+.heart-right{
+    background-image: url(playerIcons/album_icon2.png);
+    background-size: cover;
+    width: 2vw;
+    height: 2vw;
+}
+
+.middle-player{
+    /* border: 2px solid black; */
+    height: 9.4vh;
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.middle-player-up{
+    width: 30%;
+    height: 40%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.optionplayer{
+    height: 3vh;
+    width: 3vh;
+    /* border: 2px solid black; */
+}
+
+.iconone{
+    background-image: url(playerIcons/player_icon1.png);
+    background-size: cover;
+}
+
+.icontwo{
+    background-image: url(playerIcons/player_icon2.png);
+    background-size: cover;
+}
+.iconthree{
+    background-image: url(playerIcons/player_icon3.png);
+    background-size: cover;
+}
+.iconfour{
+    background-image: url(playerIcons/player_icon4.png);
+    background-size: cover;
+}
+.iconfive{
+    background-image: url(playerIcons/player_icon5.png);
+    background-size: cover;
+}
+
+
+
+.middle-player-down{
+    width: 85%;
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.input-range{
+    width: 88%;
+}
+
+input[type="range"]{
+    width: 100%;
+
+    
+}
+
+
+.right-player{
+    /* border: 2px solid black; */
+    height: 9.4vh;
+    width: 25vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.rightone{
+    background-image: url(playerIcons/controls_icon1.png);
+    background-size: cover;
+    height: 5vh;
+    width: 4vh;
+}
+.righttwo{
+    background-image: url(playerIcons/controld_icon2\ \(1\).png);
+    background-size: cover;
+    height: 5vh;
+    width: 4vh;
+}
+.rightthree{
+    background-image: url(playerIcons/controls_icon3.png);
+    background-size: cover;
+   height: 5vh;
+    width: 5vh;
+}
+.rightfour{
+    background-image: url(playerIcons/controls_icon4.png);
+    background-size: cover;
+    height: 5vh;
+    width: 6vh;
+    line-height: 2vh;
+}
+.rightfive{
+    background-image: url(playerIcons/controls_icon5.png);
+    background-size: cover;
+    height: 5vh;
+    width: 4vh;
+    display: flex;
+    
+}
+
+.rightsix{
+    width: 7vw;
+    display: flex;
+}
+
+.rightsix input{
+    width: 100%;
+    align-items: center;
+}
+
